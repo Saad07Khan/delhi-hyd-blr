@@ -1,7 +1,7 @@
 # Real Estate Investment Data - 5 Indian Cities
 
 **Cities:** Mumbai | Bangalore | NCR | Hyderabad | Chennai  
-**Date:** January 23, 2026
+
 
 ---
 
